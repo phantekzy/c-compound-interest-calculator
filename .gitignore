@@ -1,0 +1,11 @@
+# Ignore compiled binaries
+main
+a.out
+*.o
+
+# Ignore Neovim swap files
+*.swp
+*.swo
+
+# Ignore OS specific files
+.DS_Store
